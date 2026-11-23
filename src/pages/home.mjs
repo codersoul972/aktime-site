@@ -106,7 +106,7 @@ const strings = {
       { iconPath: pianoIconPath, name: 'Piano', time: '20m', progress: 67, goal: 'of 30m', isReached: false },
     ],
     statsEyebrow: 'WITHOUT A RECORD, EFFORT IS FORGOTTEN',
-    statsTitle: "Look how far you've come",
+    statsTitle: "See how far you've come",
     statsLead:
       "Detailed statistics by activity and by period, to keep improving and never forget what you've achieved.",
     totalFocus: 'TOTAL FOCUS · THIS YEAR',
