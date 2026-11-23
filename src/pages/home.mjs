@@ -5,9 +5,9 @@ import { SUPPORT_EMAIL } from '../routes.mjs';
 
 const strings = {
   fr: {
-    pageTitle: 'Aktime — Deviens meilleur chaque jour',
+    pageTitle: 'Aktime — Révèle ton potentiel',
     comingSoon: 'Bientôt sur iPhone et Android',
-    heroTitle: 'Deviens meilleur chaque jour',
+    heroTitle: 'Révèle ton potentiel',
     heroLead: 'Dédie du temps aux activités qui comptent pour toi. Mesure ta régularité et observe ta progression.',
     storeSoon: 'bientôt',
     deviceSession: 'SESSION 2 SUR 4',
@@ -46,7 +46,7 @@ const strings = {
       { iconPath: pianoIconPath, name: 'Piano', time: '20m', progress: 67, goal: 'sur 30m', isReached: false },
     ],
     statsEyebrow: "SANS TRACE, LES EFFORTS S'OUBLIENT",
-    statsTitle: 'Analyse le fruit de tes efforts',
+    statsTitle: 'Regarde le chemin parcouru',
     statsLead:
       "Des statistiques détaillées par activité et par période pour t'améliorer davantage et ne jamais oublier ce que tu as accompli.",
     totalFocus: 'FOCUS TOTAL · CETTE ANNÉE',
@@ -65,9 +65,9 @@ const strings = {
     questionMeanwhile: 'Une question en attendant ?',
   },
   en: {
-    pageTitle: 'Aktime — Get better every day',
+    pageTitle: 'Aktime — Discover your potential',
     comingSoon: 'Coming soon to iPhone and Android',
-    heroTitle: 'Get better every day',
+    heroTitle: 'Discover your potential',
     heroLead: 'Make time for the activities that matter to you. Track your consistency and watch your progress.',
     storeSoon: 'soon',
     deviceSession: 'SESSION 2 OF 4',
@@ -106,7 +106,7 @@ const strings = {
       { iconPath: pianoIconPath, name: 'Piano', time: '20m', progress: 67, goal: 'of 30m', isReached: false },
     ],
     statsEyebrow: 'WITHOUT A RECORD, EFFORT IS FORGOTTEN',
-    statsTitle: 'See what your effort adds up to',
+    statsTitle: "Look how far you've come",
     statsLead:
       "Detailed statistics by activity and by period, to keep improving and never forget what you've achieved.",
     totalFocus: 'TOTAL FOCUS · THIS YEAR',
