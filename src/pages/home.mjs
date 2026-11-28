@@ -12,7 +12,7 @@ const strings = {
     storeSoon: 'bientôt',
     deviceSession: 'SESSION 2 SUR 4',
     deviceTodayOn: "Aujourd'hui sur",
-    modesEyebrow: "SANS TEMPS DÉDIÉ, L'ATTENTION SE FRAGMENTE",
+    modesEyebrow: "SANS TEMPS DÉDIÉ, L'ATTENTION SE DISPERSE",
     modesTitle: 'Concentre-toi sur ce qui compte',
     modes: [
       {
@@ -31,7 +31,7 @@ const strings = {
         label: 'CHRONOMÈTRE',
         time: '1:12:08',
         name: 'Chronomètre',
-        text: "Le mode sans limite, tu t'arrêtes quand tu veux. Pas de pause que du focus !",
+        text: "Le mode sans limite, tu t'arrêtes quand tu veux.",
       },
     ],
     habitsEyebrow: 'SANS RÉGULARITÉ, PAS DE PROGRÈS DURABLE',
@@ -91,7 +91,7 @@ const strings = {
         label: 'STOPWATCH',
         time: '1:12:08',
         name: 'Stopwatch',
-        text: 'The no-limit mode: stop whenever you want. No breaks, just focus!',
+        text: 'The no-limit mode: stop whenever you want.',
       },
     ],
     habitsEyebrow: 'WITHOUT CONSISTENCY, NO LASTING PROGRESS',
