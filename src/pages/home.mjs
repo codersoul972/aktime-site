@@ -72,7 +72,7 @@ const strings = {
     storeSoon: 'soon',
     deviceSession: 'SESSION 2 OF 4',
     deviceTodayOn: 'Today on',
-    modesEyebrow: 'WITHOUT DEDICATED TIME, FOCUS FALLS APART',
+    modesEyebrow: 'WITHOUT DEDICATED TIME, ATTENTION SCATTERS',
     modesTitle: 'Focus on what matters',
     modes: [
       {
