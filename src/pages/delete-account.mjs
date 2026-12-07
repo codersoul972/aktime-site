@@ -44,7 +44,7 @@ const strings = {
       "La suppression du compte <strong>n'annule pas l'abonnement</strong>. Il se gère dans les réglages de l'App Store ou de Google Play.",
     guestTitle: 'Vous utilisez Aktime sans compte ?',
     guestText:
-      "Vos données restent uniquement sur votre téléphone : rien n'est enregistré sur nos serveurs. Désinstaller l'application les supprime.",
+      "Vos activités, vos sessions et vos réglages restent sur votre téléphone : ils ne sont pas enregistrés sur nos serveurs. Désinstaller l'application les supprime.",
     detailsBefore: 'Tous les détails sont dans la ',
     privacyPolicy: 'Politique de confidentialité',
     detailsAfter: ', partie 9.',
@@ -87,7 +87,8 @@ const strings = {
     subscriptionText:
       'Deleting your account <strong>does not cancel your subscription</strong>. It is managed in your App Store or Google Play settings.',
     guestTitle: 'Using Aktime without an account?',
-    guestText: 'Your data stays only on your phone: nothing is stored on our servers. Uninstalling the app deletes it.',
+    guestText:
+      'Your activities, sessions and settings stay on your phone: they are not stored on our servers. Uninstalling the app deletes them.',
     detailsBefore: 'Full details are in the ',
     privacyPolicy: 'Privacy Policy',
     detailsAfter: ', section 9.',

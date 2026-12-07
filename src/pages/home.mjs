@@ -55,7 +55,7 @@ const strings = {
     activeDays: 'JOURS ACTIFS',
     activeDaysOutOf: ' sur 365',
     promises: [
-      { title: 'Sans publicité', text: "Aucune pub, aucun traceur, aucune mesure d'audience." },
+      { title: 'Sans publicité', text: 'Aucune publicité, aucune donnée vendue.' },
       { title: 'Mode hors ligne', text: 'Tout fonctionne hors ligne. Tes données restent sur ton téléphone.' },
       {
         title: 'Synchronisation des données',
@@ -115,7 +115,7 @@ const strings = {
     activeDays: 'ACTIVE DAYS',
     activeDaysOutOf: ' of 365',
     promises: [
-      { title: 'No ads', text: 'No ads, no trackers, no analytics.' },
+      { title: 'No ads', text: 'No ads, no data sold.' },
       { title: 'Works offline', text: 'Everything works offline. Your data stays on your phone.' },
       { title: 'Data sync', text: 'Create an account to protect your data and get it back on a new device.' },
     ],
