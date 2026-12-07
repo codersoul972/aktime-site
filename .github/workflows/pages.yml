@@ -1,5 +1,8 @@
 # À chaque envoi sur `main` : fabrique le site (npm run build) et publie le dossier dist/ sur GitHub Pages.
-# Repris du modèle officiel de GitHub (actions/starter-workflows, pages/static.yml), avec l'étape de fabrication en plus.
+# Deux jobs, comme les modèles officiels de GitHub pour les sites à fabriquer
+# (actions/starter-workflows, pages/astro.yml) : `build` fabrique et envoie le site, `deploy` le publie.
+# Dans un seul job, la publication suivait l'envoi de trop près et ne trouvait pas toujours le site
+# (« No artifacts named "github-pages" were found », 3 publications sur 9).
 name: Publier le site sur GitHub Pages
 
 on:
@@ -20,16 +23,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
+    name: Fabriquer le site
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le dépôt
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Installer Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 20
           cache: npm
@@ -38,11 +39,20 @@ jobs:
       - name: Fabriquer le site
         run: npm run build
       - name: Préparer Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Envoyer le site fabriqué
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
-      - name: Publier
+
+  deploy:
+    name: Publier
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publier sur GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
