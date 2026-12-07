@@ -165,7 +165,7 @@ Your data is only shared with the providers that help us run the service:
 
 - **Supabase** (Supabase, Inc.), which hosts the database and handles account authentication. Data is stored in the **United Kingdom (London)**. Supabase acts as a processor under a data processing agreement.
 - **Sentry** (Functional Software, Inc.), which receives the error reports described in section 3.4. They are stored in **Germany (Frankfurt)**. Sentry acts as a processor under a data processing agreement.
-- **PostHog** (PostHog, Inc.), which receives the usage statistics described in section 3.5. They are stored in **Germany (Frankfurt)**. PostHog acts as a processor.
+- **PostHog** (PostHog, Inc.), which receives the usage statistics described in section 3.5. They are stored in **Germany (Frankfurt)**. PostHog acts as a processor under a data processing agreement.
 - **Apple** and **Google**, only to sign you in, if you choose that service.
 - **Google** (Google Workspace), for our email: if you write to us, your message is received and kept in our mailbox.
 

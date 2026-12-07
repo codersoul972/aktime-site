@@ -165,7 +165,7 @@ Vos données ne sont partagées qu'avec les prestataires qui nous aident à four
 
 - **Supabase** (Supabase, Inc.), qui héberge la base de données et gère l'authentification des comptes. Les données sont stockées au **Royaume-Uni (Londres)**. Supabase agit comme sous-traitant, dans le cadre d'un accord de traitement des données.
 - **Sentry** (Functional Software, Inc.), qui reçoit les rapports d'erreur décrits dans la partie 3.4. Ils sont stockés en **Allemagne (Francfort)**. Sentry agit comme sous-traitant, dans le cadre d'un accord de traitement des données.
-- **PostHog** (PostHog, Inc.), qui reçoit les statistiques d'usage décrites dans la partie 3.5. Elles sont stockées en **Allemagne (Francfort)**. PostHog agit comme sous-traitant.
+- **PostHog** (PostHog, Inc.), qui reçoit les statistiques d'usage décrites dans la partie 3.5. Elles sont stockées en **Allemagne (Francfort)**. PostHog agit comme sous-traitant, dans le cadre d'un accord de traitement des données.
 - **Apple** et **Google**, uniquement pour la connexion à votre compte, si vous choisissez ce service.
 - **Google** (Google Workspace), pour notre messagerie : si vous nous écrivez, votre message est reçu et conservé dans notre boîte e-mail.
 

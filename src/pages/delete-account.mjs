@@ -33,10 +33,13 @@ const strings = {
       'vos <strong>sessions de concentration</strong> ;',
       'vos <strong>réglages du minuteur</strong> et vos <strong>préférences</strong>.',
     ],
+    deletedUsageStats:
+      "Nous demandons aussi à PostHog, notre outil de statistiques d'usage, de supprimer les <strong>statistiques d'usage</strong> rattachées à votre compte. PostHog les efface dans les jours qui suivent ; des copies peuvent subsister dans ses sauvegardes techniques jusqu'à leur effacement automatique.",
     deletedOutro: 'La suppression est <strong>définitive</strong> : ces données ne peuvent pas être récupérées.',
     keptTitle: 'Ce qui peut rester, et combien de temps',
     keptItems: [
       'des copies dans les <strong>sauvegardes techniques</strong> de notre hébergeur, effacées automatiquement en <strong>30 jours</strong> au plus ;',
+      "les <strong>rapports d'erreur</strong> déjà envoyés par l'application : ils ne sont pas rattachés à votre compte et restent consultables <strong>90 jours</strong> au plus ;",
       'les <strong>journaux techniques</strong> des serveurs (adresse IP, date de connexion), gardés peu de temps pour la sécurité du service.',
     ],
     subscriptionTitle: 'Abonnement Aktime Premium',
@@ -77,10 +80,13 @@ const strings = {
       'your <strong>focus sessions</strong>;',
       'your <strong>timer settings</strong> and <strong>preferences</strong>.',
     ],
+    deletedUsageStats:
+      'We also ask PostHog, our usage statistics tool, to delete the <strong>usage statistics</strong> attached to your account. PostHog erases them in the following days; copies may remain in its technical backups until they are automatically erased.',
     deletedOutro: 'Deletion is <strong>permanent</strong>: this data cannot be recovered.',
     keptTitle: 'What may remain, and for how long',
     keptItems: [
       "copies in our host's <strong>technical backups</strong>, automatically erased within <strong>30 days</strong> at most;",
+      '<strong>error reports</strong> already sent by the app: they are not linked to your account and can be viewed for up to <strong>90 days</strong>;',
       'server <strong>technical logs</strong> (IP address, connection date), kept for a short time for the security of the service.',
     ],
     subscriptionTitle: 'Aktime Premium subscription',
@@ -141,6 +147,7 @@ export function renderDeleteAccountPage({ lang }) {
       <ul>
           ${renderListItems(text.deletedItems)}
       </ul>
+      <p>${text.deletedUsageStats}</p>
       <p>${text.deletedOutro}</p>
     </div>
   </section>
